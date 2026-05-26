@@ -123,16 +123,33 @@ def buscar_usuario_por_id(usuario_id):
 
 def menu_autenticacao():
 
-    from utils.componentes import (
-        titulo,
-        mensagem_erro,
-        mensagem_sucesso
-    )
+    def titulo(texto):
 
-    from utils.formatacao import (
-        limpar_tela,
-        linha_separadora
-    )
+        print("\n" + "=" * 40)
+        print(texto)
+        print("=" * 40)
+
+
+    def mensagem_erro(msg):
+
+        print(f"\n[ERRO] {msg}")
+
+
+    def mensagem_sucesso(msg):
+
+        print(f"\n[SUCESSO] {msg}")
+
+
+    def limpar_tela():
+
+        import os
+        os.system("cls")
+
+
+    def linha_separadora():
+
+        print("=" * 40)
+        
 
     while True:
 
